@@ -1,0 +1,8 @@
+# Les scripts shell et les logs d'exemple DOIVENT rester en LF :
+# un checkout en CRLF sous Windows casserait leur exécution sous bash
+# ($'\r': command not found) et le parsing des logs.
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.log text eol=lf
+*.md text eol=lf

@@ -1,0 +1,17 @@
+[VPN] 01:12 login failed admin 145.77.22.19
+[VPN] 01:12 login failed admin 145.77.22.19
+[VPN] 01:13 login failed admin 145.77.22.19
+[VPN] 01:13 login success admin 145.77.22.19
+[AD] 01:14 privilege escalation admin
+[AD] 01:15 new user created helpdesk_admin
+[AD] 01:15 helpdesk_admin added to administrators
+[ENDPOINT] 01:16 powershell execution
+[ENDPOINT] 01:17 download file tool.exe
+[ENDPOINT] 01:18 suspicious process started
+[FILESERVER] 01:20 access FILE-SRV01
+[FILESERVER] 01:21 access FILE-SRV02
+[FILESERVER] 01:22 download detected 300 files
+[FILESERVER] 01:23 download detected 600 files
+[SYSTEM] 01:24 log deletion attempt
+[SYSTEM] 01:25 scheduled task created
+[SYSTEM] 01:26 VPN disconnect

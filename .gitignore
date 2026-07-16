@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Configuration locale Claude Code
+.claude/
+
+# Fichiers générés par les scripts à l'exécution (jamais versionnés)
+mco_monitor.log*
+mco_alerts.log*
+backup.log
+.backup.lock
+*.csv

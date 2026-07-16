@@ -1,0 +1,51 @@
+[09:00:01] login success - user: julie - IP: 192.168.1.10
+[09:00:02] login success - user: pierre - IP: 192.168.1.11
+[09:00:03] login success - user: claire - IP: 192.168.1.15
+[09:00:04] login success - user: marc - IP: 192.168.1.18
+[09:00:05] login failed - user: admin - IP: 212.45.88.12
+[09:00:06] login failed - user: admin - IP: 212.45.88.12
+[09:00:07] login failed - user: admin - IP: 212.45.88.12
+[09:00:08] login failed - user: admin - IP: 212.45.88.12
+[09:00:09] login failed - user: admin - IP: 212.45.88.12
+[09:00:10] login failed - user: admin - IP: 212.45.88.12
+[09:00:11] login success - user: julie - IP: 192.168.1.10
+[09:00:12] login success - user: pierre - IP: 192.168.1.11
+[09:00:13] login failed - user: admin - IP: 212.45.88.12
+[09:00:14] login failed - user: admin - IP: 212.45.88.12
+[09:00:15] login failed - user: admin - IP: 212.45.88.12
+[09:00:16] login failed - user: admin - IP: 212.45.88.12
+[09:00:17] login failed - user: admin - IP: 212.45.88.12
+[09:00:18] login success - user: claire - IP: 192.168.1.15
+[09:00:19] login success - user: marc - IP: 192.168.1.18
+[09:00:20] login failed - user: admin - IP: 212.45.88.12
+[09:00:21] login failed - user: admin - IP: 212.45.88.12
+[09:00:22] login failed - user: admin - IP: 212.45.88.12
+[09:00:23] login failed - user: admin - IP: 212.45.88.12
+[09:00:24] login failed - user: admin - IP: 212.45.88.12
+[09:00:25] login success - user: julie - IP: 192.168.1.10
+[09:00:26] login failed - user: admin - IP: 212.45.88.12
+[09:00:27] login failed - user: admin - IP: 212.45.88.12
+[09:00:28] login failed - user: admin - IP: 212.45.88.12
+[09:00:29] login failed - user: admin - IP: 212.45.88.12
+[09:00:30] login success - user: pierre - IP: 192.168.1.11
+[09:00:31] login failed - user: admin - IP: 212.45.88.12
+[09:00:32] login failed - user: admin - IP: 212.45.88.12
+[09:00:33] login failed - user: admin - IP: 212.45.88.12
+[09:00:34] login failed - user: admin - IP: 212.45.88.12
+[09:00:35] login success - user: claire - IP: 192.168.1.15
+[09:00:36] login failed - user: admin - IP: 212.45.88.12
+[09:00:37] login failed - user: admin - IP: 212.45.88.12
+[09:00:38] login failed - user: admin - IP: 212.45.88.12
+[09:00:39] login failed - user: admin - IP: 212.45.88.12
+[09:00:40] login success - user: admin - IP: 212.45.88.12
+[09:00:42] access granted - server: AUTH-SRV01
+[09:00:45] privilege escalation - user: admin
+[09:00:47] account enumeration detected
+[09:00:50] login success - user: service_account - IP: 192.168.1.50
+[09:01:02] new user created - temp_admin
+[09:01:05] group membership change - temp_admin to administrators
+[09:01:12] powershell execution detected
+[09:01:18] scheduled task created
+[09:01:25] log deletion attempt detected
+[09:01:30] security logs cleared
+[09:01:45] outbound connection detected - 212.45.88.12
